@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "228430269474",
+    "project_id": "mobile2-firebase-auth",
+    "storage_bucket": "mobile2-firebase-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228430269474:android:d31cab1e5e01df06a88e7b",
+        "android_client_info": {
+          "package_name": "com.example.auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxVcfLUhf56zSNSOHfdrYg_AGqapKJz_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
